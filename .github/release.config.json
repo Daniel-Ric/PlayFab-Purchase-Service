@@ -1,0 +1,7 @@
+{
+  "name": "PlayFab Purchase Service",
+  "stable": "master",
+  "prefix": "PlayPurchase",
+  "spec": "src/utils/swagger.js",
+  "docs": "README.md"
+}
