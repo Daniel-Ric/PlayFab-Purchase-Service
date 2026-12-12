@@ -1,5 +1,34 @@
 # Changelog
 
+## 2.3.2 (2026-12-12)
+
+### Security
+
+- Update transitive dependencies to resolve audit findings
+
+### Documentation
+
+- Explain preview testing and stable promotion
+
+### Build and maintenance
+
+- Publish grouped release notes for preview and stable channels
+
+### Dependencies
+
+| Package | Previous | Updated |
+| --- | --- | --- |
+| `axios` | `1.18.1` | `1.21.0` |
+| `chalk` | `5.6.2` | `6.0.1` |
+| `compression` | `1.8.1` | `1.8.2` |
+| `dotenv` | `17.4.2` | `18.0.9` |
+| `express` | `5.2.1` | `5.3.0` |
+| `express-rate-limit` | `8.6.0` | `8.7.2` |
+| `joi` | `18.2.3` | `18.3.1` |
+| `lru-cache` | `11.5.2` | `11.5.3` |
+
+[Full changelog](https://github.com/Daniel-Ric/PlayFab-Purchase-Service/compare/v2.3.1...v2.3.2) · [API documentation](https://github.com/Daniel-Ric/PlayFab-Purchase-Service/blob/v2.3.2/README.md)
+
 ## 2.3.1 (2026-07-30)
 
 ### Summary
