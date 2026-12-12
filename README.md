@@ -584,6 +584,19 @@ Purchase will fail with `AlreadyOwned` mapped to a 500 with `code: "AlreadyOwned
 
 ---
 
+## Release channels
+
+| Branch | Channel | Publication |
+| --- | --- | --- |
+| [`preview`](https://github.com/Daniel-Ric/PlayFab-Purchase-Service/tree/preview) | Preview | GitHub prerelease `vX.Y.Z-preview.N` |
+| [`master`](https://github.com/Daniel-Ric/PlayFab-Purchase-Service/tree/master) | Stable | [Latest release](https://github.com/Daniel-Ric/PlayFab-Purchase-Service/releases/latest) and [changelog](CHANGELOG.md) |
+
+Target feature PRs at `preview`. After testing, promote the reviewed changes to `master` by PR or merge. Sync Stable back into Preview after promotion. Pull requests and other branches run validation only. Preview never updates Latest or the stable changelog.
+
+CI checks Node.js 22 and 24 and compares the published OpenAPI contract with the new one. Release notes group Conventional Commits and legacy `PlayPurchase - ...` subjects, list endpoint and dependency changes, and link to the full diff. Mark incompatible changes with `!` and a `BREAKING CHANGE:` footer that explains the migration. New functionality increments minor, fixes increment patch, and breaking changes increment major. Documentation, tests and CI-only commits wait for the next Stable release.
+
+Use **Actions → CI → Run workflow** on either channel with **Publish** off to review the generated notes. Enable it for an approved manual release. An optional `X.Y.Z` may increase the calculated version. CI owns the tags.
+
 ## License
 
 This project
