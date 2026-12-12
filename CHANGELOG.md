@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.3.3 (2026-12-12)
+
+### Dependencies
+
+| Package | Previous | Updated |
+| --- | --- | --- |
+| `axios` | `1.21.0` | `1.22.0` |
+| `dotenv` | `18.0.9` | `18.0.10` |
+| `express-rate-limit` | `8.7.2` | `8.7.5` |
+| `joi` | `18.3.1` | `18.3.2` |
+| `lru-cache` | `11.5.3` | `11.5.4` |
+
+[Full changelog](https://github.com/Daniel-Ric/PlayFab-Purchase-Service/compare/v2.3.2...v2.3.3) · [API documentation](https://github.com/Daniel-Ric/PlayFab-Purchase-Service/blob/v2.3.3/README.md)
+
 ## 2.3.2 (2026-12-12)
 
 ### Security
