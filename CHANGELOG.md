@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.3.4 (2026-12-15)
+
+### Dependencies
+
+| Package | Previous | Updated |
+| --- | --- | --- |
+| `express-rate-limit` | `8.7.5` | `8.7.6` |
+| `helmet` | `8.3.0` | `9.0.0` |
+| `lru-cache` | `11.5.4` | `11.6.0` |
+
+[Full changelog](https://github.com/Daniel-Ric/PlayFab-Purchase-Service/compare/v2.3.3...v2.3.4) · [API documentation](https://github.com/Daniel-Ric/PlayFab-Purchase-Service/blob/v2.3.4/README.md)
+
 ## 2.3.3 (2026-12-12)
 
 ### Dependencies
