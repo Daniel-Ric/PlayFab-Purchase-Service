@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.3.5 (2026-12-28)
+
+### Dependencies
+
+| Package | Previous | Updated |
+| --- | --- | --- |
+| `axios` | `1.22.0` | `1.23.0` |
+| `lru-cache` | `11.6.0` | `11.6.6` |
+
+[Full changelog](https://github.com/Daniel-Ric/PlayFab-Purchase-Service/compare/v2.3.4...v2.3.5) · [API documentation](https://github.com/Daniel-Ric/PlayFab-Purchase-Service/blob/v2.3.5/README.md)
+
 ## 2.3.4 (2026-12-15)
 
 ### Dependencies
